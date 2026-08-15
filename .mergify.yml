@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: BB required-team-id boundary merge
+    conditions:
+      - title = BB required team id gate canary
+    actions:
+      merge:
+        method: merge
